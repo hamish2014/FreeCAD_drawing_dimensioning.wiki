@@ -61,6 +61,6 @@ Upon clicking on **linear dimensions** or **linear dimension stack** you will ge
 * changing the placement of the dimensions afterwards can be done by selecting the dimension in the tree view,
 and changing the values in the section "Placement Clicks" in the data tab
 
-* changing the dimension tho a half linear dimension ca be done by selecting the dimension in the tree view and
+* changing the dimension to a half linear dimension ca be done by selecting the dimension in the tree view and
 setting the value for "half Dimension_linear" to true. The dimension will be using the half towrds the second
 click point
