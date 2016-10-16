@@ -39,3 +39,7 @@
 [**Insert welding symbols**]()
 
 [**Help**]()
+
+[**Drawing Templates**]()
+
+[**Preferences of drawing dimensioning**]()
